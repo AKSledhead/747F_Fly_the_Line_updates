@@ -1,5 +1,9 @@
-﻿0.9.314
-- Changed: Rebranded under Magnolia Aero.
+﻿0.9.315
+- Changed: Off in the phase list reads "Off - the crew stop", and the log says the crew are off
+- Fixed: The call_checklist key binding calls the Before Takeoff and Before Landing checklists, as their buttons do. The cleared_onto_runway key then lines up, as it waits for Before Takeoff
+
+0.9.314
+- Added: An email address for support in the manual, under Reporting a problem
 
 0.9.313
 - Added: Settings > Crew > First officer flows, Flight engineer flows, Checklists and briefings, and Callouts, each on its own. Set your own switches and keep the checklists and calls
@@ -127,7 +131,7 @@
 - Changed: QRH flows move the pack valves where the procedure says pack valves; Engine Fuel Leak sets every main tank pump, the override pumps and all four crossfeeds; Loss of All Generators opens all four crossfeeds; Re-establishment of Stabilizer Trim puts one switch to NORM; CSD Oil Out trips the generator breaker first
 - Changed: After a divert, the top of descent, the fuel check, the arrival QNH, the landing elevation, the transition level and the off-track watch follow the divert airport, and a second divert re-arms the cruise pause
 - Changed: Time compression needs a top of descent or a cruise pause to stop before, and stops before a pause set to another airport or a Zulu time
-- Changed: Loading another aircraft, or a new airport on the ground, stands the crew down
+- Changed: Loading another aircraft, or a new airport on the ground, turns the crew off
 - Changed: Resume crew climb engages the climb modes and climb thrust again
 - Changed: The pressurisation FLT ALT follows a higher altitude window, and accelerating to cruise Mach stops 15 knots short of the speed limit
 - Changed: Warnings that need electrical power work in flight on the engine generators; equipment smoke and the pressurisation rate limit light are read from the cockpit lamps
@@ -140,7 +144,7 @@
 - Changed: The gear handle goes to OFF once every gear light is out, however dim; the takeoff trim drive stops once the aeroplane is rolling; the reserve fuel valves wait for a readable gross weight; the scavenge pump turns off when the centre tank stops going down; the fuel leak watch and the hourly fuel check count flight time at any time compression
 - Changed: The crew's lines no longer cut a queued call short, and a settings file copied from Windows loads cleanly on a Mac or Linux
 - Changed: The manual is redesigned: easier to read and print, with current screenshots
-- Changed: When the crew are stood down in flight, the engineer says "You have the fuel panel"
+- Changed: When the crew are turned off in flight, the engineer says "You have the fuel panel"
 
 0.9.296
 - Changed: Clearer, shorter descriptions on the panel's tooltips and in the manual
