@@ -1,5 +1,5 @@
-747 Fly the Line - third-party notices
-=====================================
+747 Fly the Line by Magnolia Aero - third-party notices
+=======================================================
 
 This plugin is built with the libraries and the typeface below. Each is
 included here with its own licence, as those licences require.

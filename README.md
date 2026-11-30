@@ -1,8 +1,8 @@
 # 747 Fly the Line — Freighter — updates
 
-Updates for **747 Fly the Line**, a first officer and flight engineer for
-the Felis Boeing 747-200 freighter in X-Plane 12. SkunkCrafts Updater
-downloads them from here.
+Updates for **747 Fly the Line** by **Magnolia Aero**, a first officer and
+flight engineer for the Felis Boeing 747-200 freighter in X-Plane 12.
+SkunkCrafts Updater downloads them from here.
 
 **This is for the freighter, `747F_Felis`, only.** The Felis passenger
 747-200 is a separate aircraft and is not supported yet. It will have its
@@ -51,3 +51,9 @@ folder. Updates never change them.
 Windows, macOS and Linux. Most testing is on Windows.
 
 Versions numbered `0.9.x` are pre-release.
+
+## Support
+
+Email **info@magnoliaaero.com** with the version (bottom left of the
+panel), what happened, `747_Fly_the_Line.log` from the `64` folder and
+X-Plane's `Log.txt`.

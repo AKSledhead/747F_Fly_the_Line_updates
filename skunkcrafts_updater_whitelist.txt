@@ -1,8 +1,8 @@
-64/lin.xpl|2037501728
-64/mac.xpl|997892102
-64/win.xpl|2710325197
-changelog.txt|1949677749
-THIRD_PARTY_NOTICES.txt|4175051505
+64/lin.xpl|935505895
+64/mac.xpl|2335120728
+64/win.xpl|1127361135
+changelog.txt|1214030091
+THIRD_PARTY_NOTICES.txt|1931088911
 voice/EU/lines.pak|2541955560
 voice/UK/lines.pak|4155695408
 voice/US/lines.pak|2776414141
